@@ -1,0 +1,12 @@
+{
+  "name": "dsh-skyvoice",
+  "version": "1.4.0",
+  "type": "module",
+  "description": "Windows 上的 DSH 连续语音与悬浮字幕",
+  "meta": { "title": "SkyVoice", "description": "本机识别，按停顿自动发送，跨窗口显示会话回复" },
+  "exports": { ".": "./index.js", "./client": "./client.js", "./package.json": "./package.json" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-slots","@deepseek-ai/dsh-client-ui-session"] }
+  }
+}

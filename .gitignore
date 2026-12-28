@@ -1,0 +1,6 @@
+SkyVoice.exe
+*.pdb
+*.zip
+*.wav
+.env*
+node_modules/
